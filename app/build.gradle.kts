@@ -38,6 +38,9 @@ android {
 }
 
 dependencies {
+    //Material Time Picker
+    implementation(libs.material.v1130)
+
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)

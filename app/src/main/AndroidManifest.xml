@@ -2,6 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -12,8 +14,18 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.RelearnService">
         <activity
+            android:name=".ContentNotification"
+            android:exported="false" />
+
+        <receiver
+            android:name=".BroadcastShotNotification"
+            android:enabled="true"
+            android:exported="false" />
+
+        <activity
             android:name=".MainActivity"
-            android:exported="true">
+            android:exported="true"
+            tools:ignore="MissingClass">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
