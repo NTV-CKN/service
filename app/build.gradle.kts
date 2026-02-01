@@ -38,6 +38,11 @@ android {
 }
 
 dependencies {
+    // Coroutine worker
+    implementation (libs.androidx.work.runtime.ktx)
+    //glide
+    implementation(libs.glide)
+
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
